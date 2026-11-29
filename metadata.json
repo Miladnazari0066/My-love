@@ -1,0 +1,6 @@
+{
+  "name": "نامه عاشقانه روز زن",
+  "description": "کارت تبریک تعاملی و عاشقانه روز زن در قالب پاکت نامه لاکچری با موسیقی پیانو و ویولن و سه عکس یادگاری.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
