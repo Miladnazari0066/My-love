@@ -153,6 +153,15 @@ test('computeFocalCropRect preserves exact aspect ratio and keeps all three veri
   }
 });
 
+test('all photo asset paths are relative so GitHub Pages subpaths resolve images cleanly', () => {
+  for (const photo of PHOTO_ASSETS) {
+    assert.ok(
+      photo.src.startsWith('./assets/'),
+      `Photo "${photo.id}" must use relative ./assets/ path, got: ${photo.src}`
+    );
+  }
+});
+
 test('choreography finale reveals all three photos simultaneously and getSceneAtTime clamps safely', () => {
   const finale = evaluateFilmState(31.4);
   assert.ok(finale.photos.every((p) => p.opacity > 0.99));

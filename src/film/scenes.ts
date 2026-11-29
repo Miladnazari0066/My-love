@@ -51,7 +51,7 @@ export const FILM_DURATION_SEC = 34.0;
 export const PHOTO_ASSETS: readonly PhotoAssetSpec[] = [
   {
     id: 'photo1',
-    src: '/assets/aistudio/IMG_3146_6667165d.jpeg',
+    src: './assets/aistudio/IMG_3146_6667165d.jpeg',
     label: 'لحظه‌های ساده',
     alt: 'پرتره عاشقانه در نور طلایی غروب زیر درخت',
     naturalWidth: 1633,
@@ -63,7 +63,7 @@ export const PHOTO_ASSETS: readonly PhotoAssetSpec[] = [
   },
   {
     id: 'photo2',
-    src: '/assets/aistudio/IMG_3148_46635909.jpeg',
+    src: './assets/aistudio/IMG_3148_46635909.jpeg',
     label: 'لبخندِ تو',
     alt: 'پرتره با لبخند گرم در نور آفتاب طلایی',
     naturalWidth: 640,
@@ -75,7 +75,7 @@ export const PHOTO_ASSETS: readonly PhotoAssetSpec[] = [
   },
   {
     id: 'photo3',
-    src: '/assets/aistudio/IMG_3147_236cac19.jpeg',
+    src: './assets/aistudio/IMG_3147_236cac19.jpeg',
     label: 'هر روز با تو',
     alt: 'پرتره دو نفره عاشقانه در آغوش گرم هم',
     naturalWidth: 928,
